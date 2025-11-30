@@ -6,6 +6,7 @@ body {
     flex-direction: row;
     justify-content: center;
     background-color: black;
+    min-width: fit-content;
 }
 
 .landing-page {
@@ -14,12 +15,19 @@ body {
     flex-direction: column;
 }
 
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #1F2937;
+    padding: 0 120px 120px;
+}
+
 .hero {
     display: flex;
     flex-direction: column;
-    padding: 0 120px 120px;
-    background-color: #1F2937;
     gap: 80px;
+    overflow: auto;
 }
 
 .hero-header {
@@ -28,8 +36,9 @@ body {
     justify-content: space-between;
     align-items: center;
     gap: 48px;
-    padding: 8px 120px;
+    padding: 8px 0;
     overflow: auto;
+    max-width: 1000px;
 }
 
 .logo {
@@ -61,7 +70,8 @@ a {
     align-items: center;
     gap: 40px;
     overflow: auto;
-    padding: 0 120px;
+    padding: 0;
+    max-width: 1000px;
 }
 
 .hero-info {
@@ -94,6 +104,7 @@ a {
     display: flex;
     justify-content: center;
     align-items: center;
+    overflow: auto;
 }
 
 button {
@@ -154,3 +165,34 @@ button {
     text-align: center;
     max-width: 150px;
 }
+
+.quote-section-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: #E5E7EB;
+    padding: 120px;
+}
+
+.quote-section {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    max-width: 700px;
+}
+
+.quote {
+    font-size: 36px;
+    color: #1F2937;
+    font-weight: 300;
+    font-style: italic;
+}
+
+.identity {
+    font-size: 18px;
+    color: #1F2937;
+    font-weight: 900;
+    text-align: right;
+    padding: 0 36px;
+}
+
