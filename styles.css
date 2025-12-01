@@ -27,7 +27,6 @@ body {
     display: flex;
     flex-direction: column;
     gap: 80px;
-    overflow: auto;
 }
 
 .hero-header {
@@ -37,7 +36,6 @@ body {
     align-items: center;
     gap: 48px;
     padding: 8px 0;
-    overflow: auto;
     max-width: 1000px;
 }
 
@@ -69,7 +67,6 @@ a {
     justify-content: space-around;
     align-items: center;
     gap: 40px;
-    overflow: auto;
     padding: 0;
     max-width: 1000px;
 }
@@ -104,7 +101,6 @@ a {
     display: flex;
     justify-content: center;
     align-items: center;
-    overflow: auto;
 }
 
 button {
