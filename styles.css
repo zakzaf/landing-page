@@ -62,7 +62,7 @@ a {
     text-decoration: none;
 }
 
-.hero-section {
+.hero-content {
     display: flex;
     flex-flow: row wrap;
     justify-content: space-around;
@@ -143,7 +143,7 @@ button {
     gap: 60px;
 }
 
-.information-item {
+.content-item {
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -203,7 +203,7 @@ button {
     padding: 100px;
 }
 
-.cta-section {
+.cta {
     box-sizing: border-box;
     flex: 1;
     display: flex;
